@@ -1,0 +1,788 @@
+{
+  "transactions": [
+    {
+      "id": 28,
+      "type": "income",
+      "category": "용돈",
+      "amount": 2506000,
+      "memo": "부모님 용돈",
+      "date": "2026-05-07"
+    },
+    {
+      "id": 32,
+      "type": "income",
+      "category": "용돈",
+      "amount": 1882000,
+      "memo": "부모님 용돈",
+      "date": "2026-05-07"
+    },
+    {
+      "id": 38,
+      "type": "income",
+      "category": "보너스",
+      "amount": 2803000,
+      "memo": "성과급",
+      "date": "2026-05-06"
+    },
+    {
+      "id": 76,
+      "type": "income",
+      "category": "환급",
+      "amount": 1754000,
+      "memo": "세금환급",
+      "date": "2026-05-03"
+    },
+    {
+      "id": 81,
+      "type": "expense",
+      "category": "주거",
+      "amount": 37000,
+      "memo": "관리비",
+      "date": "2026-05-01"
+    },
+    {
+      "id": 42,
+      "type": "expense",
+      "category": "의료",
+      "amount": 109000,
+      "memo": "건강검진",
+      "date": "2026-04-30"
+    },
+    {
+      "id": 67,
+      "type": "expense",
+      "category": "의료",
+      "amount": 154000,
+      "memo": "약국",
+      "date": "2026-04-30"
+    },
+    {
+      "id": 23,
+      "type": "income",
+      "category": "이자수익",
+      "amount": 2222000,
+      "memo": "은행이자",
+      "date": "2026-04-29"
+    },
+    {
+      "id": 27,
+      "type": "expense",
+      "category": "기타",
+      "amount": 35000,
+      "memo": "후원",
+      "date": "2026-04-28"
+    },
+    {
+      "id": 31,
+      "type": "expense",
+      "category": "통신",
+      "amount": 16000,
+      "memo": "휴대폰요금",
+      "date": "2026-04-27"
+    },
+    {
+      "id": 43,
+      "type": "expense",
+      "category": "의료",
+      "amount": 153000,
+      "memo": "건강검진",
+      "date": "2026-04-24"
+    },
+    {
+      "id": 87,
+      "type": "expense",
+      "category": "통신",
+      "amount": 18000,
+      "memo": "휴대폰요금",
+      "date": "2026-04-24"
+    },
+    {
+      "id": 12,
+      "type": "expense",
+      "category": "교통",
+      "amount": 66000,
+      "memo": "버스카드충전",
+      "date": "2026-04-21"
+    },
+    {
+      "id": 1,
+      "type": "expense",
+      "category": "의료",
+      "amount": 62000,
+      "memo": "약국",
+      "date": "2026-04-18"
+    },
+    {
+      "id": 41,
+      "type": "expense",
+      "category": "교육",
+      "amount": 14000,
+      "memo": "온라인강의",
+      "date": "2026-04-14"
+    },
+    {
+      "id": 21,
+      "type": "expense",
+      "category": "기타",
+      "amount": 6000,
+      "memo": "기타지출",
+      "date": "2026-04-13"
+    },
+    {
+      "id": 52,
+      "type": "expense",
+      "category": "식비",
+      "amount": 98000,
+      "memo": "마트장보기",
+      "date": "2026-04-12"
+    },
+    {
+      "id": 3,
+      "type": "income",
+      "category": "용돈",
+      "amount": 652000,
+      "memo": "부모님 용돈",
+      "date": "2026-04-09"
+    },
+    {
+      "id": 54,
+      "type": "expense",
+      "category": "식비",
+      "amount": 149000,
+      "memo": "김밥천국",
+      "date": "2026-04-09"
+    },
+    {
+      "id": 97,
+      "type": "expense",
+      "category": "교육",
+      "amount": 11000,
+      "memo": "온라인강의",
+      "date": "2026-04-07"
+    },
+    {
+      "id": 17,
+      "type": "expense",
+      "category": "식비",
+      "amount": 96000,
+      "memo": "마트장보기",
+      "date": "2026-04-06"
+    },
+    {
+      "id": 5,
+      "type": "expense",
+      "category": "통신",
+      "amount": 134000,
+      "memo": "인터넷",
+      "date": "2026-04-05"
+    },
+    {
+      "id": 60,
+      "type": "expense",
+      "category": "교육",
+      "amount": 34000,
+      "memo": "온라인강의",
+      "date": "2026-04-05"
+    },
+    {
+      "id": 39,
+      "type": "expense",
+      "category": "쇼핑",
+      "amount": 16000,
+      "memo": "백화점",
+      "date": "2026-04-02"
+    },
+    {
+      "id": 45,
+      "type": "expense",
+      "category": "식비",
+      "amount": 24000,
+      "memo": "김밥천국",
+      "date": "2026-03-30"
+    },
+    {
+      "id": 77,
+      "type": "expense",
+      "category": "교육",
+      "amount": 58000,
+      "memo": "학원비",
+      "date": "2026-03-28"
+    },
+    {
+      "id": 78,
+      "type": "expense",
+      "category": "주거",
+      "amount": 74000,
+      "memo": "수도요금",
+      "date": "2026-03-23"
+    },
+    {
+      "id": 14,
+      "type": "expense",
+      "category": "의료",
+      "amount": 126000,
+      "memo": "약국",
+      "date": "2026-03-22"
+    },
+    {
+      "id": 83,
+      "type": "expense",
+      "category": "식비",
+      "amount": 115000,
+      "memo": "편의점",
+      "date": "2026-03-22"
+    },
+    {
+      "id": 62,
+      "type": "expense",
+      "category": "교통",
+      "amount": 104000,
+      "memo": "버스카드충전",
+      "date": "2026-03-20"
+    },
+    {
+      "id": 100,
+      "type": "expense",
+      "category": "쇼핑",
+      "amount": 44000,
+      "memo": "백화점",
+      "date": "2026-03-16"
+    },
+    {
+      "id": 89,
+      "type": "expense",
+      "category": "주거",
+      "amount": 30000,
+      "memo": "전기요금",
+      "date": "2026-03-13"
+    },
+    {
+      "id": 66,
+      "type": "expense",
+      "category": "기타",
+      "amount": 45000,
+      "memo": "후원",
+      "date": "2026-03-12"
+    },
+    {
+      "id": 96,
+      "type": "expense",
+      "category": "식비",
+      "amount": 107000,
+      "memo": "마트장보기",
+      "date": "2026-03-12"
+    },
+    {
+      "id": 29,
+      "type": "expense",
+      "category": "통신",
+      "amount": 42000,
+      "memo": "인터넷",
+      "date": "2026-03-11"
+    },
+    {
+      "id": 94,
+      "type": "expense",
+      "category": "교통",
+      "amount": 78000,
+      "memo": "KTX",
+      "date": "2026-03-11"
+    },
+    {
+      "id": 7,
+      "type": "expense",
+      "category": "교육",
+      "amount": 24000,
+      "memo": "학원비",
+      "date": "2026-03-09"
+    },
+    {
+      "id": 34,
+      "type": "expense",
+      "category": "의료",
+      "amount": 115000,
+      "memo": "약국",
+      "date": "2026-03-07"
+    },
+    {
+      "id": 25,
+      "type": "income",
+      "category": "보너스",
+      "amount": 913000,
+      "memo": "성과급",
+      "date": "2026-03-05"
+    },
+    {
+      "id": 22,
+      "type": "expense",
+      "category": "쇼핑",
+      "amount": 138000,
+      "memo": "쿠팡",
+      "date": "2026-03-02"
+    },
+    {
+      "id": 63,
+      "type": "expense",
+      "category": "기타",
+      "amount": 116000,
+      "memo": "기부",
+      "date": "2026-03-01"
+    },
+    {
+      "id": 80,
+      "type": "expense",
+      "category": "기타",
+      "amount": 7000,
+      "memo": "후원",
+      "date": "2026-02-28"
+    },
+    {
+      "id": 69,
+      "type": "expense",
+      "category": "의료",
+      "amount": 79000,
+      "memo": "건강검진",
+      "date": "2026-02-25"
+    },
+    {
+      "id": 72,
+      "type": "income",
+      "category": "급여",
+      "amount": 2892000,
+      "memo": "월급",
+      "date": "2026-02-25"
+    },
+    {
+      "id": 19,
+      "type": "expense",
+      "category": "통신",
+      "amount": 65000,
+      "memo": "인터넷",
+      "date": "2026-02-23"
+    },
+    {
+      "id": 20,
+      "type": "expense",
+      "category": "경조사",
+      "amount": 103000,
+      "memo": "결혼축의금",
+      "date": "2026-02-22"
+    },
+    {
+      "id": 65,
+      "type": "expense",
+      "category": "경조사",
+      "amount": 46000,
+      "memo": "선물",
+      "date": "2026-02-21"
+    },
+    {
+      "id": 88,
+      "type": "income",
+      "category": "환급",
+      "amount": 3206000,
+      "memo": "세금환급",
+      "date": "2026-02-21"
+    },
+    {
+      "id": 57,
+      "type": "expense",
+      "category": "통신",
+      "amount": 144000,
+      "memo": "인터넷",
+      "date": "2026-02-20"
+    },
+    {
+      "id": 26,
+      "type": "expense",
+      "category": "주거",
+      "amount": 98000,
+      "memo": "관리비",
+      "date": "2026-02-18"
+    },
+    {
+      "id": 55,
+      "type": "expense",
+      "category": "식비",
+      "amount": 117000,
+      "memo": "김밥천국",
+      "date": "2026-02-18"
+    },
+    {
+      "id": 11,
+      "type": "expense",
+      "category": "주거",
+      "amount": 53000,
+      "memo": "월세",
+      "date": "2026-02-17"
+    },
+    {
+      "id": 4,
+      "type": "expense",
+      "category": "교통",
+      "amount": 22000,
+      "memo": "주유",
+      "date": "2026-02-16"
+    },
+    {
+      "id": 48,
+      "type": "expense",
+      "category": "의료",
+      "amount": 151000,
+      "memo": "건강검진",
+      "date": "2026-02-16"
+    },
+    {
+      "id": 53,
+      "type": "expense",
+      "category": "기타",
+      "amount": 21000,
+      "memo": "후원",
+      "date": "2026-02-16"
+    },
+    {
+      "id": 86,
+      "type": "expense",
+      "category": "의료",
+      "amount": 24000,
+      "memo": "약국",
+      "date": "2026-02-16"
+    },
+    {
+      "id": 18,
+      "type": "expense",
+      "category": "기타",
+      "amount": 98000,
+      "memo": "기타지출",
+      "date": "2026-02-15"
+    },
+    {
+      "id": 33,
+      "type": "income",
+      "category": "부수입",
+      "amount": 2907000,
+      "memo": "프리랜서 작업",
+      "date": "2026-02-15"
+    },
+    {
+      "id": 90,
+      "type": "income",
+      "category": "이자수익",
+      "amount": 1215000,
+      "memo": "은행이자",
+      "date": "2026-02-14"
+    },
+    {
+      "id": 64,
+      "type": "income",
+      "category": "부수입",
+      "amount": 1670000,
+      "memo": "프리랜서 작업",
+      "date": "2026-02-09"
+    },
+    {
+      "id": 13,
+      "type": "income",
+      "category": "환급",
+      "amount": 1538000,
+      "memo": "세금환급",
+      "date": "2026-02-08"
+    },
+    {
+      "id": 51,
+      "type": "expense",
+      "category": "식비",
+      "amount": 28000,
+      "memo": "마트장보기",
+      "date": "2026-02-07"
+    },
+    {
+      "id": 30,
+      "type": "income",
+      "category": "용돈",
+      "amount": 1393000,
+      "memo": "부모님 용돈",
+      "date": "2026-02-05"
+    },
+    {
+      "id": 98,
+      "type": "expense",
+      "category": "주거",
+      "amount": 41000,
+      "memo": "전기요금",
+      "date": "2026-02-03"
+    },
+    {
+      "id": 56,
+      "type": "expense",
+      "category": "주거",
+      "amount": 80000,
+      "memo": "가스요금",
+      "date": "2026-01-30"
+    },
+    {
+      "id": 37,
+      "type": "expense",
+      "category": "쇼핑",
+      "amount": 40000,
+      "memo": "올리브영",
+      "date": "2026-01-23"
+    },
+    {
+      "id": 79,
+      "type": "income",
+      "category": "용돈",
+      "amount": 500000,
+      "memo": "부모님 용돈",
+      "date": "2026-01-19"
+    },
+    {
+      "id": 70,
+      "type": "expense",
+      "category": "문화생활",
+      "amount": 63000,
+      "memo": "넷플릭스",
+      "date": "2026-01-15"
+    },
+    {
+      "id": 91,
+      "type": "expense",
+      "category": "주거",
+      "amount": 100000,
+      "memo": "가스요금",
+      "date": "2026-01-15"
+    },
+    {
+      "id": 59,
+      "type": "income",
+      "category": "투자수익",
+      "amount": 2944000,
+      "memo": "주식배당",
+      "date": "2026-01-14"
+    },
+    {
+      "id": 82,
+      "type": "expense",
+      "category": "식비",
+      "amount": 108000,
+      "memo": "김밥천국",
+      "date": "2026-01-12"
+    },
+    {
+      "id": 73,
+      "type": "expense",
+      "category": "문화생활",
+      "amount": 66000,
+      "memo": "콘서트",
+      "date": "2026-01-07"
+    },
+    {
+      "id": 75,
+      "type": "expense",
+      "category": "주거",
+      "amount": 117000,
+      "memo": "전기요금",
+      "date": "2026-01-07"
+    },
+    {
+      "id": 50,
+      "type": "expense",
+      "category": "경조사",
+      "amount": 147000,
+      "memo": "조의금",
+      "date": "2025-12-31"
+    },
+    {
+      "id": 40,
+      "type": "expense",
+      "category": "주거",
+      "amount": 90000,
+      "memo": "관리비",
+      "date": "2025-12-29"
+    },
+    {
+      "id": 61,
+      "type": "expense",
+      "category": "교통",
+      "amount": 58000,
+      "memo": "택시",
+      "date": "2025-12-25"
+    },
+    {
+      "id": 71,
+      "type": "expense",
+      "category": "교육",
+      "amount": 30000,
+      "memo": "도서구매",
+      "date": "2025-12-24"
+    },
+    {
+      "id": 35,
+      "type": "expense",
+      "category": "통신",
+      "amount": 20000,
+      "memo": "인터넷",
+      "date": "2025-12-23"
+    },
+    {
+      "id": 99,
+      "type": "expense",
+      "category": "주거",
+      "amount": 102000,
+      "memo": "월세",
+      "date": "2025-12-23"
+    },
+    {
+      "id": 44,
+      "type": "income",
+      "category": "급여",
+      "amount": 2523000,
+      "memo": "월급",
+      "date": "2025-12-20"
+    },
+    {
+      "id": 92,
+      "type": "expense",
+      "category": "교육",
+      "amount": 92000,
+      "memo": "학원비",
+      "date": "2025-12-20"
+    },
+    {
+      "id": 49,
+      "type": "income",
+      "category": "부수입",
+      "amount": 818000,
+      "memo": "프리랜서 작업",
+      "date": "2025-12-17"
+    },
+    {
+      "id": 95,
+      "type": "expense",
+      "category": "교통",
+      "amount": 59000,
+      "memo": "버스카드충전",
+      "date": "2025-12-14"
+    },
+    {
+      "id": 16,
+      "type": "income",
+      "category": "환급",
+      "amount": 2570000,
+      "memo": "세금환급",
+      "date": "2025-12-06"
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "category": "통신",
+      "amount": 56000,
+      "memo": "인터넷",
+      "date": "2025-12-05"
+    },
+    {
+      "id": 15,
+      "type": "income",
+      "category": "급여",
+      "amount": 1645000,
+      "memo": "월급",
+      "date": "2025-12-05"
+    },
+    {
+      "id": 58,
+      "type": "income",
+      "category": "용돈",
+      "amount": 3070000,
+      "memo": "부모님 용돈",
+      "date": "2025-12-05"
+    },
+    {
+      "id": 68,
+      "type": "expense",
+      "category": "쇼핑",
+      "amount": 136000,
+      "memo": "쿠팡",
+      "date": "2025-12-01"
+    },
+    {
+      "id": 47,
+      "type": "expense",
+      "category": "주거",
+      "amount": 135000,
+      "memo": "월세",
+      "date": "2025-11-24"
+    },
+    {
+      "id": 6,
+      "type": "income",
+      "category": "환급",
+      "amount": 3151000,
+      "memo": "보험환급",
+      "date": "2025-11-23"
+    },
+    {
+      "id": 36,
+      "type": "expense",
+      "category": "교통",
+      "amount": 33000,
+      "memo": "KTX",
+      "date": "2025-11-23"
+    },
+    {
+      "id": 46,
+      "type": "expense",
+      "category": "기타",
+      "amount": 133000,
+      "memo": "후원",
+      "date": "2025-11-21"
+    },
+    {
+      "id": 93,
+      "type": "expense",
+      "category": "식비",
+      "amount": 113000,
+      "memo": "마트장보기",
+      "date": "2025-11-21"
+    },
+    {
+      "id": 9,
+      "type": "income",
+      "category": "투자수익",
+      "amount": 2010000,
+      "memo": "주식배당",
+      "date": "2025-11-20"
+    },
+    {
+      "id": 10,
+      "type": "expense",
+      "category": "문화생활",
+      "amount": 69000,
+      "memo": "콘서트",
+      "date": "2025-11-20"
+    },
+    {
+      "id": 8,
+      "type": "expense",
+      "category": "교통",
+      "amount": 118000,
+      "memo": "주유",
+      "date": "2025-11-16"
+    },
+    {
+      "id": 85,
+      "type": "expense",
+      "category": "교육",
+      "amount": 111000,
+      "memo": "온라인강의",
+      "date": "2025-11-15"
+    },
+    {
+      "id": 24,
+      "type": "income",
+      "category": "이자수익",
+      "amount": 2158000,
+      "memo": "은행이자",
+      "date": "2025-11-11"
+    }
+  ]
+}
